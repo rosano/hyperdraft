@@ -76,10 +76,6 @@ Help me keep creating projects that are public, accessible for free, and open-so
 
 <a href="https://rosano.ca/back"><img alt="Send a gift" src="https://static.rosano.ca/_shared/_RCSGiftButton.svg" /></a>
 
-## License
-
-The code is released under a [Hippocratic License](https://firstdonoharm.dev), modified to exclude its use for surveillance capitalism and also to require large for-profit entities to purchase a paid license.
-
 ## Questions
 
 Feel free to reach out on [Mastodon](https://rosano.ca/mastodon) or [Bluesky](https://rosano.ca/bluesky).
